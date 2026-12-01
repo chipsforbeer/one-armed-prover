@@ -1,0 +1,6 @@
+{
+  "name": "one-armed-prover",
+  "private": true,
+  "type": "module",
+  "scripts": { "rtp": "node tools/rtp.js" }
+}
